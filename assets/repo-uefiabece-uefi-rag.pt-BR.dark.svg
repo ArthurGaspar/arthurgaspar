@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="284" height="235" viewBox="0 0 284 235" role="img" aria-label="uefi-rag · RAG sobre ementas, PPCs e provas da UFABC: busca híbrida com pgvector, respostas citadas em streaming e avaliação automatizada.">
-<title>uefi-rag · RAG sobre ementas, PPCs e provas da UFABC: busca híbrida com pgvector, respostas citadas em streaming e avaliação automatizada.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="235" viewBox="0 0 284 235" role="img" aria-label="uefi-rag · RAG sobre ementas, PPCs e provas da UFABC: busca híbrida com pgvector, citações validadas, servidor MCP e avaliação própria.">
+<title>uefi-rag · RAG sobre ementas, PPCs e provas da UFABC: busca híbrida com pgvector, citações validadas, servidor MCP e avaliação própria.</title>
 <defs>
 <linearGradient id="papel" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#1A2130"/>
@@ -20,6 +20,6 @@
 </g>
 <path d="M0 219 V13 Q142 -13 284 13 V219 A16 16 0 0 1 268 235 H16 A16 16 0 0 1 0 219 Z" fill="none" stroke="#30363D"/>
 <text x="142" y="144" font-family="ui-monospace,SFMono-Regular,'SF Mono',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#E6EDF3" text-anchor="middle">uefi-rag</text>
-<text x="16" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#9198A1">RAG sobre ementas, PPCs e provas da UFABC:</text><text x="16" y="180.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#9198A1">busca híbrida com pgvector, respostas citadas em</text><text x="16" y="195" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#9198A1">streaming e avaliação automatizada.</text>
+<text x="16" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#9198A1">RAG sobre ementas, PPCs e provas da UFABC:</text><text x="16" y="180.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#9198A1">busca híbrida com pgvector, citações validadas,</text><text x="16" y="195" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#9198A1">servidor MCP e avaliação própria.</text>
 <circle cx="20.5" cy="214" r="4.5" fill="#3178c6"/><text x="30" y="218" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#9198A1">TypeScript</text>
 </svg>

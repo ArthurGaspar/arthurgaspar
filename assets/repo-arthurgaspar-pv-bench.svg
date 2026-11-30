@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="284" height="235" viewBox="0 0 284 235" role="img" aria-label="pv-bench · Benchmark for Brazilian Portuguese comprehension in LLMs: 64 hand-written items, objective grading.">
-<title>pv-bench · Benchmark for Brazilian Portuguese comprehension in LLMs: 64 hand-written items, objective grading.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="235" viewBox="0 0 284 235" role="img" aria-label="pv-bench · Reproducible LLM benchmark for informal Brazilian Portuguese: 160 items, 8 models × 3 runs, bootstrap CIs, blind human annotation.">
+<title>pv-bench · Reproducible LLM benchmark for informal Brazilian Portuguese: 160 items, 8 models × 3 runs, bootstrap CIs, blind human annotation.</title>
 <defs>
 <linearGradient id="papel" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F4F8FF"/>
@@ -20,6 +20,6 @@
 </g>
 <path d="M0 219 V13 Q142 -13 284 13 V219 A16 16 0 0 1 268 235 H16 A16 16 0 0 1 0 219 Z" fill="none" stroke="#E7E9F0"/>
 <text x="142" y="144" font-family="ui-monospace,SFMono-Regular,'SF Mono',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#16203A" text-anchor="middle">pv-bench</text>
-<text x="16" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">Benchmark for Brazilian Portuguese</text><text x="16" y="180.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">comprehension in LLMs: 64 hand-written items,</text><text x="16" y="195" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">objective grading.</text>
+<text x="16" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">Reproducible LLM benchmark for informal</text><text x="16" y="180.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">Brazilian Portuguese: 160 items, 8 models × 3 runs,</text><text x="16" y="195" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">bootstrap CIs, blind human annotation.</text>
 <circle cx="20.5" cy="214" r="4.5" fill="#3572A5"/><text x="30" y="218" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#54607A">Python</text>
 </svg>
