@@ -174,14 +174,14 @@ ${cabecalho("cases")}
 <div class="pilha">
 ${cases
   .map(
-    (c, i) => `<article class="case" style="--i:${i}" aria-labelledby="case-${esc(c.repo)}">
+    (c, i) => `<article class="case" style="--i:${i}" aria-labelledby="case-${esc(c.nome)}">
 <div class="case-topo">
 <p class="case-numero">${esc(p.case)} ${String(i + 1).padStart(2, "0")}<span>/ ${String(cases.length).padStart(2, "0")}</span></p>
-<a class="case-repo" href="https://github.com/ArthurGaspar/${esc(c.repo)}">${esc(c.repo)} <span aria-hidden="true">→</span></a>
+<a class="case-repo" href="${esc(c.url)}">${esc(c.nome)} <span aria-hidden="true">→</span></a>
 </div>
 <div class="case-cabeca${c.capa ? "" : " sem-capa"}">
-<h3 id="case-${esc(c.repo)}">${prosa(c.titulo)}</h3>
-${c.capa ? `<a class="case-capa" href="https://github.com/ArthurGaspar/${esc(c.repo)}" tabindex="-1" aria-hidden="true"><img src="${ctx.raiz}capas/${esc(c.capa)}" alt="" width="960" height="540" loading="lazy" decoding="async"></a>` : ""}
+<h3 id="case-${esc(c.nome)}">${prosa(c.titulo)}</h3>
+${c.capa ? `<a class="case-capa" href="${esc(c.url)}" tabindex="-1" aria-hidden="true"><img src="${ctx.raiz}capas/${esc(c.capa)}" alt="" width="960" height="540" loading="lazy" decoding="async"></a>` : ""}
 </div>
 <div class="case-colunas">
 ${["problema", "abordagem", "resultado"]

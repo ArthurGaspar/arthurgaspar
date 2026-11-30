@@ -1,9 +1,13 @@
 {
   "en": {
     "nome": "Arthur Gaspar",
-    "papel": "Full Stack Software Engineer · LLM & AI integrations",
+    "papel": "AI Engineer · LLM Agents · RAG · Evals",
     "lugar": "São Caetano do Sul, SP, Brazil · UFABC",
     "interesses": [
+      {
+        "icone": "ia",
+        "rotulo": "LLM agents"
+      },
       {
         "icone": "software",
         "rotulo": "Software"
@@ -89,7 +93,7 @@
       }
     },
     "categorias": {
-      "ia": "Artificial intelligence",
+      "ia": "AI engineering",
       "academico": "Research and education",
       "uefimcp": "UÉFI MCP servers",
       "habilidades": "Skills",
@@ -98,7 +102,7 @@
       "misc": "Misc"
     },
     "pagina": {
-      "titulo": "Arthur Gaspar · Full Stack Software Engineer · LLM & AI integrations",
+      "titulo": "Arthur Gaspar · AI Engineer · LLM Agents · RAG · Evals",
       "link": "Read my story",
       "historia": "My story",
       "cases": "Case studies",
@@ -124,9 +128,13 @@
   },
   "pt-BR": {
     "nome": "Arthur Gaspar",
-    "papel": "Engenheiro de Software Full Stack · Integrações com LLMs e IA",
+    "papel": "AI Engineer · Agentes LLM · RAG · Evals",
     "lugar": "São Caetano do Sul, SP, Brasil · UFABC",
     "interesses": [
+      {
+        "icone": "ia",
+        "rotulo": "Agentes LLM"
+      },
       {
         "icone": "software",
         "rotulo": "Software"
@@ -212,7 +220,7 @@
       }
     },
     "categorias": {
-      "ia": "Inteligência artificial",
+      "ia": "Engenharia de IA",
       "academico": "Pesquisa e educação",
       "uefimcp": "Servidores MCP UÉFI",
       "habilidades": "Habilidades",
@@ -221,7 +229,7 @@
       "misc": "Diversos"
     },
     "pagina": {
-      "titulo": "Arthur Gaspar · Engenheiro de Software Full Stack · Integrações com LLMs e IA",
+      "titulo": "Arthur Gaspar · AI Engineer · Agentes LLM · RAG · Evals",
       "link": "Conheça minha história",
       "historia": "Minha história",
       "cases": "Estudos de caso",
@@ -247,9 +255,13 @@
   },
   "es": {
     "nome": "Arthur Gaspar",
-    "papel": "Ingeniero de Software Full Stack · Integraciones con LLMs e IA",
+    "papel": "AI Engineer · Agentes LLM · RAG · Evals",
     "lugar": "São Caetano do Sul, SP, Brasil · UFABC",
     "interesses": [
+      {
+        "icone": "ia",
+        "rotulo": "Agentes LLM"
+      },
       {
         "icone": "software",
         "rotulo": "Software"
@@ -335,7 +347,7 @@
       }
     },
     "categorias": {
-      "ia": "Inteligencia artificial",
+      "ia": "Ingeniería de IA",
       "academico": "Investigación y educación",
       "uefimcp": "Servidores MCP UÉFI",
       "habilidades": "Habilidades",
@@ -344,7 +356,7 @@
       "misc": "Varios"
     },
     "pagina": {
-      "titulo": "Arthur Gaspar · Ingeniero de Software Full Stack · Integraciones con LLMs e IA",
+      "titulo": "Arthur Gaspar · AI Engineer · Agentes LLM · RAG · Evals",
       "link": "Conoce mi historia",
       "historia": "Mi historia",
       "cases": "Casos de estudio",

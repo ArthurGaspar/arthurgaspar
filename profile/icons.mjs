@@ -36,7 +36,13 @@ const jogos = () => `
 <circle cx="20.4" cy="16.2" r="1.7" ${P()}/>
 <circle cx="23.6" cy="20.2" r="1.7" ${P()}/>`;
 
-export const ICONES = { software, pesquisa, educacao, jogos };
+/** IA: a faísca de quatro pontas, com duas menores orbitando. */
+const ia = () => `
+<path d="M15 4.5 Q16.2 13.3 25 14.5 Q16.2 15.7 15 24.5 Q13.8 15.7 5 14.5 Q13.8 13.3 15 4.5 Z" ${T()}/>
+<circle cx="25" cy="25" r="1.7" ${P()}/>
+<circle cx="25.5" cy="5.5" r="1.4" ${P()}/>`;
+
+export const ICONES = { ia, software, pesquisa, educacao, jogos };
 
 /** Estrela pequena do cabeçalho de seção. */
 export function estrela(cx, cy, r, cor = C.amarelo) {

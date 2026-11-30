@@ -440,7 +440,14 @@ function montarSite(d) {
     const html = montarPagina({
       loc,
       s,
-      h: { ...h, cases: (h.cases ?? []).map((c) => ({ ...c, capa: capaDe(c.repo).capa })) },
+      // `repo` aceita "org/nome", como no featured.json; sem dono, é do usuario.
+      h: {
+        ...h,
+        cases: (h.cases ?? []).map((c) => {
+          const [dono, nome] = c.repo.includes("/") ? c.repo.split("/") : [CFG.usuario, c.repo];
+          return { ...c, nome, url: `https://github.com/${dono}/${nome}`, capa: capaDe(nome).capa };
+        }),
+      },
       contato: HIST.contato,
       d: { ...d, categorias },
       tools: TOOLS,
