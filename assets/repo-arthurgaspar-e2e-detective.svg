@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="284" height="235" viewBox="0 0 284 235" role="img" aria-label="e2e-detective · An AI agent that investigates failing end-to-end tests and reports the culprit like a case file.">
-<title>e2e-detective · An AI agent that investigates failing end-to-end tests and reports the culprit like a case file.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="235" viewBox="0 0 284 235" role="img" aria-label="e2e-detective · An AI agent that investigates failing Playwright tests: a classifier vs. a tool-using LLM agent, scored on fault families it never saw.">
+<title>e2e-detective · An AI agent that investigates failing Playwright tests: a classifier vs. a tool-using LLM agent, scored on fault families it never saw.</title>
 <defs>
 <linearGradient id="papel" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#F4F8FF"/>
@@ -20,6 +20,6 @@
 </g>
 <path d="M0 219 V13 Q142 -13 284 13 V219 A16 16 0 0 1 268 235 H16 A16 16 0 0 1 0 219 Z" fill="none" stroke="#E7E9F0"/>
 <text x="142" y="144" font-family="ui-monospace,SFMono-Regular,'SF Mono',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#16203A" text-anchor="middle">e2e-detective</text>
-<text x="16" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">An AI agent that investigates failing end-to-end tests</text><text x="16" y="180.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">and reports the culprit like a case file.</text>
+<text x="16" y="166" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">An AI agent that investigates failing Playwright</text><text x="16" y="180.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">tests: a classifier vs. a tool-using LLM agent,</text><text x="16" y="195" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="400" fill="#54607A">scored on fault families it never saw.</text>
 <circle cx="20.5" cy="214" r="4.5" fill="#3178c6"/><text x="30" y="218" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#54607A">TypeScript</text>
 </svg>

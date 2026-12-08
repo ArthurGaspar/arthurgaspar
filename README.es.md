@@ -1,43 +1,43 @@
 <!-- Este arquivo é gerado por profile/generate.mjs. Edite profile/strings.json, não aqui. -->
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner.es.dark.svg?v=202612071823"><img src="assets/banner.es.svg?v=202612071823" alt="Arthur Gaspar · AI Engineer · Agentes LLM · RAG · Evals" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner.es.dark.svg?v=202612080109"><img src="assets/banner.es.svg?v=202612080109" alt="Arthur Gaspar · AI Engineer · Agentes LLM · RAG · Evals" width="100%"></picture>
 
-<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-en-off.dark.svg?v=202612071823"><img src="assets/chip-en-off.svg?v=202612071823" alt="English" height="30"></picture></a>
-<a href="README.pt-BR.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-pt-BR-off.dark.svg?v=202612071823"><img src="assets/chip-pt-BR-off.svg?v=202612071823" alt="Português" height="30"></picture></a>
-<a href="README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-es-on.dark.svg?v=202612071823"><img src="assets/chip-es-on.svg?v=202612071823" alt="Español" height="30"></picture></a>
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-en-off.dark.svg?v=202612080109"><img src="assets/chip-en-off.svg?v=202612080109" alt="English" height="30"></picture></a>
+<a href="README.pt-BR.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-pt-BR-off.dark.svg?v=202612080109"><img src="assets/chip-pt-BR-off.svg?v=202612080109" alt="Português" height="30"></picture></a>
+<a href="README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-es-on.dark.svg?v=202612080109"><img src="assets/chip-es-on.svg?v=202612080109" alt="Español" height="30"></picture></a>
 
 <p><a href="https://arthurgaspar.github.io/arthurgaspar/es/"><b>Conoce mi historia &rarr;</b></a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/interesses.es.dark.svg?v=202612071823"><img src="assets/interesses.es.svg?v=202612071823" alt="Agentes LLM · Software · Investigación · Educación · Juegos" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/interesses.es.dark.svg?v=202612080109"><img src="assets/interesses.es.svg?v=202612080109" alt="Agentes LLM · Software · Investigación · Educación · Juegos" width="100%"></picture>
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-projetos.es.dark.svg?v=202612071823"><img src="assets/faixa-projetos.es.svg?v=202612071823" alt="Proyectos" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-projetos.es.dark.svg?v=202612080109"><img src="assets/faixa-projetos.es.svg?v=202612080109" alt="Proyectos" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-ia.es.dark.svg?v=202612071823"><img src="assets/cat-ia.es.svg?v=202612071823" alt="Ingeniería de IA (3)" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-ia.es.dark.svg?v=202612080109"><img src="assets/cat-ia.es.svg?v=202612080109" alt="Ingeniería de IA (3)" height="44"></picture>
 
 <p>
-<a href="https://github.com/uefiabece/uefi-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-rag.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-uefi-rag.es.svg?v=202612071823" alt="uefi-rag · RAG sobre programas, planes y exámenes de la UFABC: búsqueda híbrida con pgvector, citas validadas, servidor MCP y evaluación propia." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/pv-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-pv-bench.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-pv-bench.es.svg?v=202612071823" alt="pv-bench · Benchmark reproducible de LLMs en portugués brasileño informal: 160 ítems, 8 modelos × 3 ejecuciones, IC por bootstrap, anotación ciega." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/e2e-detective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-e2e-detective.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-e2e-detective.es.svg?v=202612071823" alt="e2e-detective · Un agente de IA que investiga pruebas end-to-end que fallan y entrega al culpable como un expediente." width="268"></picture></a>
+<a href="https://github.com/uefiabece/uefi-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-rag.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-uefi-rag.es.svg?v=202612080109" alt="uefi-rag · RAG sobre programas, planes y exámenes de la UFABC: búsqueda híbrida con pgvector, citas validadas, servidor MCP y evaluación propia." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/pv-bench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-pv-bench.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-pv-bench.es.svg?v=202612080109" alt="pv-bench · Benchmark reproducible de LLMs en portugués brasileño informal: 160 ítems, 8 modelos × 3 ejecuciones, IC por bootstrap, anotación ciega." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/e2e-detective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-e2e-detective.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-e2e-detective.es.svg?v=202612080109" alt="e2e-detective · Agente de IA que investiga pruebas Playwright fallidas: clasificador vs. agente LLM con herramientas, evaluados en fallos nunca vistos." width="268"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-academico.es.dark.svg?v=202612071823"><img src="assets/cat-academico.es.svg?v=202612071823" alt="Investigación y educación (5)" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-academico.es.dark.svg?v=202612080109"><img src="assets/cat-academico.es.svg?v=202612080109" alt="Investigación y educación (5)" height="44"></picture>
 
 <p>
-<a href="https://github.com/ArthurGaspar/bioarcade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-bioarcade.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-bioarcade.es.svg?v=202612071823" alt="bioarcade · Pipeline de genómica y panel: búsqueda de sitios PAM de CRISPR, en un informe navegable." width="268"></picture></a>
-<a href="https://github.com/uefiabece/uefi-tutorial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-tutorial.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-uefi-tutorial.es.svg?v=202612071823" alt="uefi-tutorial · Tutoriales y guías de los proyectos UÉFIabecê." width="268"></picture></a>
-<a href="https://github.com/uefiabece/uefi-context"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-context.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-uefi-context.es.svg?v=202612071823" alt="uefi-context · Contexto común de todos los repositorios UÉFI, armado para alimentar los servidores MCP." width="268"></picture></a>
-<a href="https://github.com/uefiabece/ontology-app-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-ontology-app-public.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-ontology-app-public.es.svg?v=202612071823" alt="ontology-app-public · IA socrática que cuestiona en vez de responder, para formar pensamiento crítico. FastAPI y React." width="268"></picture></a>
-<a href="https://github.com/uefiabece/ontology-internal-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-ontology-internal-public.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-ontology-internal-public.es.svg?v=202612071823" alt="ontology-internal-public · El mismo método socrático como servidor MCP: mantiene el estado epistémico por reglas auditables, sin llamar a un LLM." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/bioarcade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-bioarcade.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-bioarcade.es.svg?v=202612080109" alt="bioarcade · Pipeline de genómica y panel: búsqueda de sitios PAM de CRISPR, en un informe navegable." width="268"></picture></a>
+<a href="https://github.com/uefiabece/uefi-tutorial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-tutorial.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-uefi-tutorial.es.svg?v=202612080109" alt="uefi-tutorial · Tutoriales y guías de los proyectos UÉFIabecê." width="268"></picture></a>
+<a href="https://github.com/uefiabece/uefi-context"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-context.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-uefi-context.es.svg?v=202612080109" alt="uefi-context · Contexto común de todos los repositorios UÉFI, armado para alimentar los servidores MCP." width="268"></picture></a>
+<a href="https://github.com/uefiabece/ontology-app-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-ontology-app-public.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-ontology-app-public.es.svg?v=202612080109" alt="ontology-app-public · IA socrática que cuestiona en vez de responder, para formar pensamiento crítico. FastAPI y React." width="268"></picture></a>
+<a href="https://github.com/uefiabece/ontology-internal-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-ontology-internal-public.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-ontology-internal-public.es.svg?v=202612080109" alt="ontology-internal-public · El mismo método socrático como servidor MCP: mantiene el estado epistémico por reglas auditables, sin llamar a un LLM." width="268"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-uefimcp.es.dark.svg?v=202612071823"><img src="assets/cat-uefimcp.es.svg?v=202612071823" alt="Servidores MCP UÉFI (31)" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-uefimcp.es.dark.svg?v=202612080109"><img src="assets/cat-uefimcp.es.svg?v=202612080109" alt="Servidores MCP UÉFI (31)" height="44"></picture>
 
 <p>
-<a href="https://github.com/uefiabece/uefi-uefimcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-uefimcp.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-uefi-uefimcp.es.svg?v=202612071823" alt="uefi-uefimcp · La plantilla y la base común de todos los servidores MCP de carrera UÉFI: un solo código, un servidor por carrera de la UFABC." width="268"></picture></a>
-<a href="https://github.com/orgs/uefiabece/repositories?q=uefi-uefimcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eco-uefimcp.es.dark.svg?v=202612071823"><img src="assets/eco-uefimcp.es.svg?v=202612071823" alt="Una plantilla, 30 servidores de carrera" width="540"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-uefimcp.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-uefi-uefimcp.es.svg?v=202612080109" alt="uefi-uefimcp · La plantilla y la base común de todos los servidores MCP de carrera UÉFI: un solo código, un servidor por carrera de la UFABC." width="268"></picture></a>
+<a href="https://github.com/orgs/uefiabece/repositories?q=uefi-uefimcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eco-uefimcp.es.dark.svg?v=202612080109"><img src="assets/eco-uefimcp.es.svg?v=202612080109" alt="Una plantilla, 30 servidores de carrera" width="540"></picture></a>
 </p>
 
 <details>
@@ -47,89 +47,89 @@
 
 <p><sub><b>Ingenierías · por el BC&amp;T (9)</b></sub></p>
 <p>
-<a href="https://github.com/uefiabece/uefi-uefimcp-engenharias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-engenharias.es.dark.svg?v=202612071823"><img src="assets/mcp-engenharias.es.svg?v=202612071823" alt="Ingenierías, todas · uefi-uefimcp-engenharias" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-aero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-aero.es.dark.svg?v=202612071823"><img src="assets/mcp-aero.es.svg?v=202612071823" alt="Ingeniería Aeroespacial · uefi-uefimcp-aero" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-biomed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-biomed.es.dark.svg?v=202612071823"><img src="assets/mcp-biomed.es.svg?v=202612071823" alt="Ingeniería Biomédica · uefi-uefimcp-biomed" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-eau"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eau.es.dark.svg?v=202612071823"><img src="assets/mcp-eau.es.svg?v=202612071823" alt="Ingeniería Ambiental y Urbana · uefi-uefimcp-eau" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-eng-energia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-energia.es.dark.svg?v=202612071823"><img src="assets/mcp-eng-energia.es.svg?v=202612071823" alt="Ingeniería de Energía · uefi-uefimcp-eng-energia" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-eng-gest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-gest.es.dark.svg?v=202612071823"><img src="assets/mcp-eng-gest.es.svg?v=202612071823" alt="Ingeniería de Gestión · uefi-uefimcp-eng-gest" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-eng-info"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-info.es.dark.svg?v=202612071823"><img src="assets/mcp-eng-info.es.svg?v=202612071823" alt="Ingeniería de la Información · uefi-uefimcp-eng-info" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-eng-materiais"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-materiais.es.dark.svg?v=202612071823"><img src="assets/mcp-eng-materiais.es.svg?v=202612071823" alt="Ingeniería de Materiales · uefi-uefimcp-eng-materiais" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-iar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-iar.es.dark.svg?v=202612071823"><img src="assets/mcp-iar.es.svg?v=202612071823" alt="Instrumentación, Automatización y Robótica · uefi-uefimcp-iar" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-engenharias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-engenharias.es.dark.svg?v=202612080109"><img src="assets/mcp-engenharias.es.svg?v=202612080109" alt="Ingenierías, todas · uefi-uefimcp-engenharias" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-aero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-aero.es.dark.svg?v=202612080109"><img src="assets/mcp-aero.es.svg?v=202612080109" alt="Ingeniería Aeroespacial · uefi-uefimcp-aero" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-biomed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-biomed.es.dark.svg?v=202612080109"><img src="assets/mcp-biomed.es.svg?v=202612080109" alt="Ingeniería Biomédica · uefi-uefimcp-biomed" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-eau"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eau.es.dark.svg?v=202612080109"><img src="assets/mcp-eau.es.svg?v=202612080109" alt="Ingeniería Ambiental y Urbana · uefi-uefimcp-eau" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-eng-energia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-energia.es.dark.svg?v=202612080109"><img src="assets/mcp-eng-energia.es.svg?v=202612080109" alt="Ingeniería de Energía · uefi-uefimcp-eng-energia" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-eng-gest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-gest.es.dark.svg?v=202612080109"><img src="assets/mcp-eng-gest.es.svg?v=202612080109" alt="Ingeniería de Gestión · uefi-uefimcp-eng-gest" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-eng-info"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-info.es.dark.svg?v=202612080109"><img src="assets/mcp-eng-info.es.svg?v=202612080109" alt="Ingeniería de la Información · uefi-uefimcp-eng-info" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-eng-materiais"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-eng-materiais.es.dark.svg?v=202612080109"><img src="assets/mcp-eng-materiais.es.svg?v=202612080109" alt="Ingeniería de Materiales · uefi-uefimcp-eng-materiais" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-iar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-iar.es.dark.svg?v=202612080109"><img src="assets/mcp-iar.es.svg?v=202612080109" alt="Instrumentación, Automatización y Robótica · uefi-uefimcp-iar" width="200"></picture></a>
 </p>
 <p><sub><b>Ciencias y computación · por el BC&amp;T (9)</b></sub></p>
 <p>
-<a href="https://github.com/uefiabece/uefi-uefimcp-bct"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-bct.es.dark.svg?v=202612071823"><img src="assets/mcp-bct.es.svg?v=202612071823" alt="Ciencia y Tecnología (BC&amp;T) · uefi-uefimcp-bct" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-comp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-comp.es.dark.svg?v=202612071823"><img src="assets/mcp-comp.es.svg?v=202612071823" alt="Ciencias de la Computación · uefi-uefimcp-comp" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-dados"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-dados.es.dark.svg?v=202612071823"><img src="assets/mcp-dados.es.svg?v=202612071823" alt="Ciencia de Datos · uefi-uefimcp-dados" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-mat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-mat.es.dark.svg?v=202612071823"><img src="assets/mcp-mat.es.svg?v=202612071823" alt="Matemáticas · uefi-uefimcp-mat" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-fis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-fis.es.dark.svg?v=202612071823"><img src="assets/mcp-fis.es.svg?v=202612071823" alt="Física · uefi-uefimcp-fis" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-quim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-quim.es.dark.svg?v=202612071823"><img src="assets/mcp-quim.es.svg?v=202612071823" alt="Química · uefi-uefimcp-quim" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-bio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-bio.es.dark.svg?v=202612071823"><img src="assets/mcp-bio.es.svg?v=202612071823" alt="Ciencias Biológicas · uefi-uefimcp-bio" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-biotec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-biotec.es.dark.svg?v=202612071823"><img src="assets/mcp-biotec.es.svg?v=202612071823" alt="Biotecnología · uefi-uefimcp-biotec" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-neuro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-neuro.es.dark.svg?v=202612071823"><img src="assets/mcp-neuro.es.svg?v=202612071823" alt="Neurociencia · uefi-uefimcp-neuro" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-bct"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-bct.es.dark.svg?v=202612080109"><img src="assets/mcp-bct.es.svg?v=202612080109" alt="Ciencia y Tecnología (BC&amp;T) · uefi-uefimcp-bct" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-comp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-comp.es.dark.svg?v=202612080109"><img src="assets/mcp-comp.es.svg?v=202612080109" alt="Ciencias de la Computación · uefi-uefimcp-comp" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-dados"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-dados.es.dark.svg?v=202612080109"><img src="assets/mcp-dados.es.svg?v=202612080109" alt="Ciencia de Datos · uefi-uefimcp-dados" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-mat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-mat.es.dark.svg?v=202612080109"><img src="assets/mcp-mat.es.svg?v=202612080109" alt="Matemáticas · uefi-uefimcp-mat" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-fis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-fis.es.dark.svg?v=202612080109"><img src="assets/mcp-fis.es.svg?v=202612080109" alt="Física · uefi-uefimcp-fis" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-quim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-quim.es.dark.svg?v=202612080109"><img src="assets/mcp-quim.es.svg?v=202612080109" alt="Química · uefi-uefimcp-quim" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-bio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-bio.es.dark.svg?v=202612080109"><img src="assets/mcp-bio.es.svg?v=202612080109" alt="Ciencias Biológicas · uefi-uefimcp-bio" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-biotec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-biotec.es.dark.svg?v=202612080109"><img src="assets/mcp-biotec.es.svg?v=202612080109" alt="Biotecnología · uefi-uefimcp-biotec" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-neuro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-neuro.es.dark.svg?v=202612080109"><img src="assets/mcp-neuro.es.svg?v=202612080109" alt="Neurociencia · uefi-uefimcp-neuro" width="200"></picture></a>
 </p>
 <p><sub><b>Humanidades y ciencias sociales · por el BC&amp;H (6)</b></sub></p>
 <p>
-<a href="https://github.com/uefiabece/uefi-uefimcp-bch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-bch.es.dark.svg?v=202612071823"><img src="assets/mcp-bch.es.svg?v=202612071823" alt="Ciencias y Humanidades (BC&amp;H) · uefi-uefimcp-bch" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-econo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-econo.es.dark.svg?v=202612071823"><img src="assets/mcp-econo.es.svg?v=202612071823" alt="Ciencias Económicas · uefi-uefimcp-econo" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-filo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-filo.es.dark.svg?v=202612071823"><img src="assets/mcp-filo.es.svg?v=202612071823" alt="Filosofía · uefi-uefimcp-filo" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-pp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-pp.es.dark.svg?v=202612071823"><img src="assets/mcp-pp.es.svg?v=202612071823" alt="Políticas Públicas · uefi-uefimcp-pp" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-ri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-ri.es.dark.svg?v=202612071823"><img src="assets/mcp-ri.es.svg?v=202612071823" alt="Relaciones Internacionales · uefi-uefimcp-ri" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-planejamento-territorial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-planejamento-territorial.es.dark.svg?v=202612071823"><img src="assets/mcp-planejamento-territorial.es.svg?v=202612071823" alt="Planificación Territorial · uefi-uefimcp-planejamento-territorial" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-bch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-bch.es.dark.svg?v=202612080109"><img src="assets/mcp-bch.es.svg?v=202612080109" alt="Ciencias y Humanidades (BC&amp;H) · uefi-uefimcp-bch" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-econo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-econo.es.dark.svg?v=202612080109"><img src="assets/mcp-econo.es.svg?v=202612080109" alt="Ciencias Económicas · uefi-uefimcp-econo" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-filo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-filo.es.dark.svg?v=202612080109"><img src="assets/mcp-filo.es.svg?v=202612080109" alt="Filosofía · uefi-uefimcp-filo" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-pp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-pp.es.dark.svg?v=202612080109"><img src="assets/mcp-pp.es.svg?v=202612080109" alt="Políticas Públicas · uefi-uefimcp-pp" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-ri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-ri.es.dark.svg?v=202612080109"><img src="assets/mcp-ri.es.svg?v=202612080109" alt="Relaciones Internacionales · uefi-uefimcp-ri" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-planejamento-territorial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-planejamento-territorial.es.dark.svg?v=202612080109"><img src="assets/mcp-planejamento-territorial.es.svg?v=202612080109" alt="Planificación Territorial · uefi-uefimcp-planejamento-territorial" width="200"></picture></a>
 </p>
 <p><sub><b>Profesorados (6)</b></sub></p>
 <p>
-<a href="https://github.com/uefiabece/uefi-uefimcp-lcne"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-lcne.es.dark.svg?v=202612071823"><img src="assets/mcp-lcne.es.svg?v=202612071823" alt="Ciencias Naturales y Exactas (LCNE) · uefi-uefimcp-lcne" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-lch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-lch.es.dark.svg?v=202612071823"><img src="assets/mcp-lch.es.svg?v=202612071823" alt="Ciencias Humanas (LCH) · uefi-uefimcp-lch" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-leila"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-leila.es.dark.svg?v=202612071823"><img src="assets/mcp-leila.es.svg?v=202612071823" alt="Educación de las Infancias, Lenguajes y Artes (LEILA) · uefi-uefimcp-leila" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-geo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-geo.es.dark.svg?v=202612071823"><img src="assets/mcp-geo.es.svg?v=202612071823" alt="Geografía · uefi-uefimcp-geo" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-hist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-hist.es.dark.svg?v=202612071823"><img src="assets/mcp-hist.es.svg?v=202612071823" alt="Historia · uefi-uefimcp-hist" width="200"></picture></a>
-<a href="https://github.com/uefiabece/uefi-uefimcp-pedagogia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-pedagogia.es.dark.svg?v=202612071823"><img src="assets/mcp-pedagogia.es.svg?v=202612071823" alt="Pedagogía · uefi-uefimcp-pedagogia" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-lcne"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-lcne.es.dark.svg?v=202612080109"><img src="assets/mcp-lcne.es.svg?v=202612080109" alt="Ciencias Naturales y Exactas (LCNE) · uefi-uefimcp-lcne" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-lch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-lch.es.dark.svg?v=202612080109"><img src="assets/mcp-lch.es.svg?v=202612080109" alt="Ciencias Humanas (LCH) · uefi-uefimcp-lch" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-leila"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-leila.es.dark.svg?v=202612080109"><img src="assets/mcp-leila.es.svg?v=202612080109" alt="Educación de las Infancias, Lenguajes y Artes (LEILA) · uefi-uefimcp-leila" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-geo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-geo.es.dark.svg?v=202612080109"><img src="assets/mcp-geo.es.svg?v=202612080109" alt="Geografía · uefi-uefimcp-geo" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-hist"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-hist.es.dark.svg?v=202612080109"><img src="assets/mcp-hist.es.svg?v=202612080109" alt="Historia · uefi-uefimcp-hist" width="200"></picture></a>
+<a href="https://github.com/uefiabece/uefi-uefimcp-pedagogia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-pedagogia.es.dark.svg?v=202612080109"><img src="assets/mcp-pedagogia.es.svg?v=202612080109" alt="Pedagogía · uefi-uefimcp-pedagogia" width="200"></picture></a>
 </p>
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-habilidades.es.dark.svg?v=202612071823"><img src="assets/cat-habilidades.es.svg?v=202612071823" alt="Habilidades (7)" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-habilidades.es.dark.svg?v=202612080109"><img src="assets/cat-habilidades.es.svg?v=202612080109" alt="Habilidades (7)" height="44"></picture>
 
 <p>
-<a href="https://github.com/ArthurGaspar/monitor-de-ec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-monitor-de-ec.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-monitor-de-ec.es.svg?v=202612071823" alt="monitor-de-ec · La economía brasileña por los balances de las cotizadas: ETL en Python sobre CVM y Tesoro, panel y boletín de LLM verificado." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/radar-vagas-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-radar-vagas-public.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-radar-vagas-public.es.svg?v=202612071823" alt="radar-vagas-public · Radar de vacantes cada hora en 10 ATS y 4 portales: dedup entre fuentes, score de compatibilidad estilo ATS sin IA, Discord." width="268"></picture></a>
-<a href="https://github.com/uefiabece/uefi-matricula"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-matricula.es.dark.svg?v=202612071823"><img src="assets/repo-uefiabece-uefi-matricula.es.svg?v=202612071823" alt="uefi-matricula · Matrícula de la UFABC hecha para el pico: fila virtual, asignación por prioridad, saga en Kafka con outbox, QR offline." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/tft-meta-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-tft-meta-pipeline.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-tft-meta-pipeline.es.svg?v=202612071823" alt="tft-meta-pipeline · Pipeline ETL serverless de datos del meta de Teamfight Tactics, simulando servicios AWS desde cero." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/sp-transit-logistics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-sp-transit-logistics.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-sp-transit-logistics.es.svg?v=202612071823" alt="sp-transit-logistics · Optimizador de rutas sobre el feed en vivo del transporte de São Paulo, con análisis en un sitio estático." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/pokemon-md-guild-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-pokemon-md-guild-ledger.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-pokemon-md-guild-ledger.es.svg?v=202612071823" alt="pokemon-md-guild-ledger · API Spring Boot (Java 21) con libro mayor auditable y a prueba de concurrencia, para un gremio Mystery Dungeon." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/blast-radius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-blast-radius.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-blast-radius.es.svg?v=202612071823" alt="blast-radius · API ASP.NET Core que mapea qué sitios tuyos alcanza cada CVE: NVD y GitHub, con KEV y EPSS." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/monitor-de-ec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-monitor-de-ec.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-monitor-de-ec.es.svg?v=202612080109" alt="monitor-de-ec · La economía brasileña por los balances de las cotizadas: ETL en Python sobre CVM y Tesoro, panel y boletín de LLM verificado." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/radar-vagas-public"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-radar-vagas-public.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-radar-vagas-public.es.svg?v=202612080109" alt="radar-vagas-public · Radar de vacantes cada hora en 10 ATS y 4 portales: dedup entre fuentes, score de compatibilidad estilo ATS sin IA, Discord." width="268"></picture></a>
+<a href="https://github.com/uefiabece/uefi-matricula"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-uefiabece-uefi-matricula.es.dark.svg?v=202612080109"><img src="assets/repo-uefiabece-uefi-matricula.es.svg?v=202612080109" alt="uefi-matricula · Matrícula de la UFABC hecha para el pico: fila virtual, asignación por prioridad, saga en Kafka con outbox, QR offline." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/tft-meta-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-tft-meta-pipeline.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-tft-meta-pipeline.es.svg?v=202612080109" alt="tft-meta-pipeline · Pipeline ETL serverless de datos del meta de Teamfight Tactics, simulando servicios AWS desde cero." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/sp-transit-logistics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-sp-transit-logistics.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-sp-transit-logistics.es.svg?v=202612080109" alt="sp-transit-logistics · Optimizador de rutas sobre el feed en vivo del transporte de São Paulo, con análisis en un sitio estático." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/pokemon-md-guild-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-pokemon-md-guild-ledger.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-pokemon-md-guild-ledger.es.svg?v=202612080109" alt="pokemon-md-guild-ledger · API Spring Boot (Java 21) con libro mayor auditable y a prueba de concurrencia para un gremio Mystery Dungeon, y app React Native." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/blast-radius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-blast-radius.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-blast-radius.es.svg?v=202612080109" alt="blast-radius · API ASP.NET Core que mapea qué sitios tuyos alcanza cada CVE: NVD y GitHub, con KEV y EPSS." width="268"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-artisticas.es.dark.svg?v=202612071823"><img src="assets/cat-artisticas.es.svg?v=202612071823" alt="Herramientas artísticas (2)" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-artisticas.es.dark.svg?v=202612080109"><img src="assets/cat-artisticas.es.svg?v=202612080109" alt="Herramientas artísticas (2)" height="44"></picture>
 
 <p>
-<a href="https://github.com/ArthurGaspar/char-creator-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-char-creator-mcp.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-char-creator-mcp.es.svg?v=202612071823" alt="char-creator-mcp · Un servidor MCP que compila personalidades de personajes en Markdown, para escritura y worldbuilding." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/psychic-visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-psychic-visualizer.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-psychic-visualizer.es.svg?v=202612071823" alt="psychic-visualizer · Visualizador de música en el navegador, al estilo Winamp y MilkDrop, rehecho para la web moderna." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/char-creator-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-char-creator-mcp.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-char-creator-mcp.es.svg?v=202612080109" alt="char-creator-mcp · Un servidor MCP que compila personalidades de personajes en Markdown, para escritura y worldbuilding." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/psychic-visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-psychic-visualizer.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-psychic-visualizer.es.svg?v=202612080109" alt="psychic-visualizer · Visualizador de música en el navegador, al estilo Winamp y MilkDrop, rehecho para la web moderna." width="268"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-criativo.es.dark.svg?v=202612071823"><img src="assets/cat-criativo.es.svg?v=202612071823" alt="Creativo (2)" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cat-criativo.es.dark.svg?v=202612080109"><img src="assets/cat-criativo.es.svg?v=202612080109" alt="Creativo (2)" height="44"></picture>
 
 <p>
-<a href="https://github.com/ArthurGaspar/hexmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-hexmap.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-hexmap.es.svg?v=202612071823" alt="hexmap · Generador de mapas hexagonales para juegos de estrategia." width="268"></picture></a>
-<a href="https://github.com/ArthurGaspar/dl-test"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-dl-test.es.dark.svg?v=202612071823"><img src="assets/repo-arthurgaspar-dl-test.es.svg?v=202612071823" alt="dl-test · Un intento deliberado del peor sitio posible. Educativo, a su manera." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/hexmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-hexmap.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-hexmap.es.svg?v=202612080109" alt="hexmap · Generador de mapas hexagonales para juegos de estrategia." width="268"></picture></a>
+<a href="https://github.com/ArthurGaspar/dl-test"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-arthurgaspar-dl-test.es.dark.svg?v=202612080109"><img src="assets/repo-arthurgaspar-dl-test.es.svg?v=202612080109" alt="dl-test · Un intento deliberado del peor sitio posible. Educativo, a su manera." width="268"></picture></a>
 </p>
 
 <p align="right"><a href="https://github.com/ArthurGaspar?tab=repositories">Todos los repositorios públicos &rarr;</a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-numeros.es.dark.svg?v=202612071823"><img src="assets/faixa-numeros.es.svg?v=202612071823" alt="En números" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-numeros.es.dark.svg?v=202612080109"><img src="assets/faixa-numeros.es.svg?v=202612080109" alt="En números" width="100%"></picture>
 
 <table>
 <tr>
-  <td width="50%" valign="top"><b>Lenguajes más usados</b><br><sub>repositorios públicos y privados</sub><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linguagens.dark.svg?v=202612071823"><img src="assets/linguagens.svg?v=202612071823" alt="Lenguajes más usados" width="100%"></picture></td>
-  <td width="50%" valign="top"><b>Escribiendo código, casi todos los días</b><br><sub>últimos 12 meses</sub><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sequencia.es.dark.svg?v=202612071823"><img src="assets/sequencia.es.svg?v=202612071823" alt="Escribiendo código, casi todos los días" width="100%"></picture></td>
+  <td width="50%" valign="top"><b>Lenguajes más usados</b><br><sub>repositorios públicos y privados</sub><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linguagens.dark.svg?v=202612080109"><img src="assets/linguagens.svg?v=202612080109" alt="Lenguajes más usados" width="100%"></picture></td>
+  <td width="50%" valign="top"><b>Escribiendo código, casi todos los días</b><br><sub>últimos 12 meses</sub><br><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sequencia.es.dark.svg?v=202612080109"><img src="assets/sequencia.es.svg?v=202612080109" alt="Escribiendo código, casi todos los días" width="100%"></picture></td>
 </tr>
 </table>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contribuicoes.es.dark.svg?v=202612071823"><img src="assets/contribuicoes.es.svg?v=202612071823" alt="644 contribuciones en el último año" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contribuicoes.es.dark.svg?v=202612080109"><img src="assets/contribuicoes.es.svg?v=202612080109" alt="657 contribuciones en el último año" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-ferramentas.es.dark.svg?v=202612071823"><img src="assets/faixa-ferramentas.es.svg?v=202612071823" alt="Herramientas que uso" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-ferramentas.es.dark.svg?v=202612080109"><img src="assets/faixa-ferramentas.es.svg?v=202612080109" alt="Herramientas que uso" width="100%"></picture>
 
 <div align="center">
 
@@ -169,6 +169,8 @@
 <p>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
 <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux">
+<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native">
+<img src="https://img.shields.io/badge/Expo-1F2328?style=flat-square&logo=expo&logoColor=white" alt="Expo">
 <img src="https://img.shields.io/badge/Next.js-1F2328?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
 <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
@@ -187,6 +189,8 @@
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
 <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">
 <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" alt="Flyway">
+<img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka">
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS">
 <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
@@ -204,6 +208,7 @@
 <img src="https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=.net&logoColor=white" alt="xUnit">
 <img src="https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square" alt="Testcontainers">
 <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest">
+<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest">
 </p>
 <p><sub><b>Creación y productividad</b></sub></p>
 <p>
@@ -231,10 +236,10 @@
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-contato.es.dark.svg?v=202612071823"><img src="assets/faixa-contato.es.svg?v=202612071823" alt="Hablemos" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/faixa-contato.es.dark.svg?v=202612080109"><img src="assets/faixa-contato.es.svg?v=202612080109" alt="Hablemos" width="100%"></picture>
 
 <p><a href="https://www.linkedin.com/in/arthur-gaspar-197a7b265/"><img src="https://img.shields.io/badge/LinkedIn-2F6FE0?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://orcid.org/0009-0002-1994-5429"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
 <a href="http://lattes.cnpq.br/9977874151104568"><img src="https://img.shields.io/badge/Lattes-1E53B8?style=flat-square" alt="Lattes"></a></p>
 
-<p><sub>Badges generadas el 2026-12-07</sub></p>
+<p><sub>Badges generadas el 2026-12-08</sub></p>
