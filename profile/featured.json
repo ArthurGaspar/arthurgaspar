@@ -25,9 +25,9 @@
         {
           "repo": "e2e-detective",
           "desc": {
-            "en": "An AI agent that investigates failing end-to-end tests and reports the culprit like a case file.",
-            "pt-BR": "Um agente de IA que investiga testes end-to-end falhando e entrega o culpado como num inquérito.",
-            "es": "Un agente de IA que investiga pruebas end-to-end que fallan y entrega al culpable como un expediente."
+            "en": "An AI agent that investigates failing Playwright tests: a classifier vs. a tool-using LLM agent, scored on fault families it never saw.",
+            "pt-BR": "Agente de IA que investiga testes Playwright falhando: classificador contra agente de LLM com ferramentas, avaliados em falhas inéditas.",
+            "es": "Agente de IA que investiga pruebas Playwright fallidas: clasificador vs. agente LLM con herramientas, evaluados en fallos nunca vistos."
           }
         }
       ]
@@ -191,9 +191,9 @@
         {
           "repo": "pokemon-md-guild-ledger",
           "desc": {
-            "en": "Spring Boot (Java 21) API with an auditable, concurrency-safe ledger, for a Mystery Dungeon-style guild.",
-            "pt-BR": "API Spring Boot (Java 21) com livro-razão auditável e à prova de concorrência, para uma guilda Mystery Dungeon.",
-            "es": "API Spring Boot (Java 21) con libro mayor auditable y a prueba de concurrencia, para un gremio Mystery Dungeon."
+            "en": "Spring Boot (Java 21) API with an auditable, concurrency-safe ledger for a Mystery Dungeon-style guild, plus a React Native app.",
+            "pt-BR": "API Spring Boot (Java 21) com livro-razão auditável e à prova de concorrência para uma guilda Mystery Dungeon, e app React Native.",
+            "es": "API Spring Boot (Java 21) con libro mayor auditable y a prueba de concurrencia para un gremio Mystery Dungeon, y app React Native."
           }
         },
         {

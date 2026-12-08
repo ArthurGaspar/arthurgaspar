@@ -42,6 +42,8 @@
       "badges": [
         { "nome": "React", "cor": "61DAFB", "logo": "react", "logoCor": "black" },
         { "nome": "Redux", "cor": "764ABC", "logo": "redux" },
+        { "nome": "React Native", "cor": "61DAFB", "logo": "react", "logoCor": "black" },
+        { "nome": "Expo", "cor": "1F2328", "logo": "expo" },
         { "nome": "Next.js", "cor": "1F2328", "logo": "next.js" },
         { "nome": "Node.js", "cor": "5FA04E", "logo": "node.js" },
         { "nome": "Spring Boot", "cor": "6DB33F", "logo": "springboot" },
@@ -62,6 +64,8 @@
         { "nome": "MongoDB", "cor": "47A248", "logo": "mongodb" },
         { "nome": "MariaDB", "cor": "003545", "logo": "mariadb" },
         { "nome": "Flyway", "cor": "CC0200", "logo": "flyway" },
+        { "nome": "Redis", "cor": "FF4438", "logo": "redis" },
+        { "nome": "Apache Kafka", "cor": "231F20", "logo": "apachekafka" },
         { "nome": "AWS", "cor": "232F3E" },
         { "nome": "Google Cloud", "cor": "4285F4", "logo": "googlecloud" },
         { "nome": "Kubernetes", "cor": "326CE5", "logo": "kubernetes" },
@@ -80,7 +84,8 @@
         { "nome": "JUnit 5", "cor": "25A162", "logo": "junit5" },
         { "nome": "xUnit", "cor": "512BD4", "logo": ".net" },
         { "nome": "Testcontainers", "cor": "291A3F" },
-        { "nome": "Pytest", "cor": "0A9EDC", "logo": "pytest" }
+        { "nome": "Pytest", "cor": "0A9EDC", "logo": "pytest" },
+        { "nome": "Jest", "cor": "C21325", "logo": "jest" }
       ]
     },
     {
