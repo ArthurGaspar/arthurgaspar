@@ -23,6 +23,14 @@
           }
         },
         {
+          "repo": "pv-bench-audio",
+          "desc": {
+            "en": "Voice-agent benchmark in Brazilian Portuguese: simulated callers, localized vs. translated prompt, a judge calibrated on blind labels.",
+            "pt-BR": "Benchmark de agentes de voz em português brasileiro: chamador simulado, prompt localizado × traduzido, juiz calibrado por anotação cega.",
+            "es": "Benchmark de agentes de voz en portugués brasileño: llamador simulado, prompt localizado vs. traducido, juez calibrado con anotación ciega."
+          }
+        },
+        {
           "repo": "e2e-detective",
           "desc": {
             "en": "An AI agent that investigates failing Playwright tests: a classifier vs. a tool-using LLM agent, scored on fault families it never saw.",
