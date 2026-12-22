@@ -7,7 +7,7 @@
   "_categorias": "Um site só anuncia projetos da própria categoria, e nunca a si mesmo.",
   "categorias": {
     "educacional": ["uefi-rag", "ontology-app-public"],
-    "curriculo": ["pv-bench", "e2e-detective", "bioarcade", "sp-transit-logistics", "blast-radius", "monitor-de-ec"],
+    "curriculo": ["pv-bench", "pv-bench-audio", "e2e-detective", "bioarcade", "sp-transit-logistics", "blast-radius", "monitor-de-ec"],
     "criativos": ["tft-meta-pipeline", "pokemon-md-guild-ledger"]
   },
 
@@ -48,6 +48,19 @@
         "en": "Did the model really understand the message?",
         "pt-BR": "O modelo entendeu o recado?",
         "es": "¿El modelo entendió el mensaje?"
+      }
+    },
+    "pv-bench-audio": {
+      "repo": "pv-bench-audio",
+      "nome": "Sotaque bench",
+      "anuncia": false,
+      "url": "https://arthurgaspar.github.io/pv-bench-audio/",
+      "img": "pv-bench-audio.jpg",
+      "cor": "#1a5bbf",
+      "chamada": {
+        "en": "Does your voice agent speak Brazilian?",
+        "pt-BR": "Seu agente de voz fala brasileiro?",
+        "es": "¿Tu agente de voz habla brasileño?"
       }
     },
     "e2e-detective": {
