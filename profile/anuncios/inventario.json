@@ -7,7 +7,7 @@
   "_categorias": "Um site só anuncia projetos da própria categoria, e nunca a si mesmo.",
   "categorias": {
     "educacional": ["uefi-rag", "ontology-app-public"],
-    "curriculo": ["pv-bench", "pv-bench-audio", "e2e-detective", "bioarcade", "sp-transit-logistics", "blast-radius", "monitor-de-ec"],
+    "curriculo": ["pv-bench", "pv-bench-audio", "e2e-detective", "bioarcade", "sp-transit-logistics", "blast-radius", "monitor-de-ec", "mw3-latex-demo"],
     "criativos": ["tft-meta-pipeline", "pokemon-md-guild-ledger"]
   },
 
@@ -126,6 +126,19 @@
         "en": "Scout the meta, then build a board to fight with",
         "pt-BR": "Estude o meta e monte um board para lutar",
         "es": "Estudia el meta y arma un tablero para pelear"
+      }
+    },
+    "mw3-latex-demo": {
+      "repo": "mw3-latex-demo",
+      "nome": "LaTeX Studio",
+      "anuncia": false,
+      "url": "https://arthurgaspar.github.io/mw3-latex-demo/",
+      "img": "mw3-latex-demo.jpg",
+      "cor": "#8b2b40",
+      "chamada": {
+        "en": "Write LaTeX in the browser, no server, no account",
+        "pt-BR": "Escreva LaTeX no navegador, sem servidor nem conta",
+        "es": "Escribe LaTeX en el navegador, sin servidor ni cuenta"
       }
     },
     "monitor-de-ec": {

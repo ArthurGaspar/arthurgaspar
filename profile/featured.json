@@ -211,6 +211,14 @@
             "pt-BR": "API ASP.NET Core que mapeia quais dos seus sites cada CVE atinge: NVD e GitHub, com KEV e EPSS.",
             "es": "API ASP.NET Core que mapea qué sitios tuyos alcanza cada CVE: NVD y GitHub, con KEV y EPSS."
           }
+        },
+        {
+          "repo": "mw3-latex-demo",
+          "desc": {
+            "en": "In-browser LaTeX editor: pdfTeX as WebAssembly in a Web Worker, pdf.js preview with scroll sync. No backend, works offline.",
+            "pt-BR": "Editor de LaTeX no navegador: pdfTeX em WebAssembly num Web Worker, pdf.js com rolagem sincronizada. Sem backend, offline.",
+            "es": "Editor de LaTeX en el navegador: pdfTeX en WebAssembly en un Web Worker, pdf.js con scroll sincronizado. Sin backend, offline."
+          }
         }
       ]
     },
